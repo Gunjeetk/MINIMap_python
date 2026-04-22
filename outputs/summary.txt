@@ -1,0 +1,33 @@
+============================================================
+Minimap2-Style Mapper — Pipeline Summary
+============================================================
+
+INDEX STATISTICS
+  Total minimizers   : 2,393,043
+  Distinct minimizers: 1457186
+  Avg bucket size    : 1.6422
+  Max bucket size    : 160177
+
+MAPPING STATISTICS
+  Reads processed    : 500
+  Primary chains     : 1754
+  Alignment invocations: 355
+
+ACCURACY
+  Correct mappings   : 177
+  Recall             : 35.4%
+  Mean start error   : 53.31 bp
+  Mean end error     : 51.06 bp
+  Mean identity      : 81.1%
+
+TIMING
+  Total time         : 266.96s
+  Reads/sec          : 1.87
+  Bases/sec          : 21511.79
+
+OUTPUTS
+  C:\Users\Jeeet\Downloads\minimap2_sim\minimap2_sim\outputs\timing_plot.png
+  C:\Users\Jeeet\Downloads\minimap2_sim\minimap2_sim\outputs\bucket_histogram.png
+  C:\Users\Jeeet\Downloads\minimap2_sim\minimap2_sim\outputs\accuracy_plot.png
+  C:\Users\Jeeet\Downloads\minimap2_sim\minimap2_sim\outputs\metrics.json
+============================================================

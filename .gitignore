@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Large generated outputs (exceeds GitHub 100MB limit)
+outputs/anchors.jsonl
+
+# Generated synthetic data (large, reproducible from code)
+synthetic_data/ground_truth.json
+synthetic_data/reference_index.pkl
+synthetic_data/minimizer_frequency.tsv
+synthetic_data/synthetic_reads.fastq
+synthetic_data/synthetic_ref.fa
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

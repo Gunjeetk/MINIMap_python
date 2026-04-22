@@ -1,0 +1,10 @@
+{
+  "k": 15,
+  "w": 10,
+  "ref_length": 10000000,
+  "total_minimizers": 2393043,
+  "distinct_minimizers": 1457186,
+  "average_bucket_size": 1.6422,
+  "max_bucket_size": 160177,
+  "memory_estimate_bytes": 148607620
+}
